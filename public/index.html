@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JISCare - Employee Portal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="navbar">
+        <div class="nav-content">
+            <div class="brand">
+                <span class="logo">🏥</span>
+                <h1>JISCare Portal</h1>
+            </div>
+            <div class="user">
+                <span>Welcome, Employee</span>
+                <div class="avatar">👤</div>
+            </div>
+        </div>
+    </div>
+
+    <div class="hero">
+        <h1>Request Your Day Off</h1>
+        <p>Submit your time off request in seconds</p>
+    </div>
+
+    <div class="container">
+        <div class="stats">
+            <div class="stat-card blue">
+                <div class="stat-icon">✅</div>
+                <div class="stat-text">
+                    <h3>0</h3>
+                    <p>Days Used</p>
+                </div>
+            </div>
+            <div class="stat-card green">
+                <div class="stat-icon">📅</div>
+                <div class="stat-text">
+                    <h3>12</h3>
+                    <p>Available</p>
+                </div>
+            </div>
+            <div class="stat-card purple">
+                <div class="stat-icon">⏳</div>
+                <div class="stat-text">
+                    <h3>0</h3>
+                    <p>Pending</p>
+                </div>
+            </div>
+        </div>
+
+        <div id="alert"></div>
+
+        <div class="card">
+            <div class="card-header">
+                <h2>📝 Request Form</h2>
+                <p>Fill in your details below</p>
+            </div>
+
+            <form id="form" class="form">
+                <div class="row">
+                    <div class="input-group">
+                        <label>Employee ID *</label>
+                        <input type="text" id="empId" placeholder="EMP-001" required>
+                    </div>
+                    <div class="input-group">
+                        <label>Full Name *</label>
+                        <input type="text" id="empName" placeholder="Juan Santos" required>
+                    </div>
+                </div>
+
+                <div class="row">
+                    <div class="input-group">
+                        <label>Request Date *</label>
+                        <input type="date" id="reqDate" required>
+                    </div>
+                    <div class="input-group">
+                        <label>Reason</label>
+                        <select id="reason">
+                            <option>Personal</option>
+                            <option>Medical</option>
+                            <option>Family</option>
+                            <option>Emergency</option>
+                            <option>Vacation</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="input-group">
+                    <label>Notes (Optional)</label>
+                    <textarea id="notes" rows="3" placeholder="Additional information..."></textarea>
+                </div>
+
+                <div class="buttons">
+                    <button type="button" class="btn btn-check" id="checkBtn">
+                        🔍 Check Availability
+                    </button>
+                    <button type="submit" class="btn btn-submit">
+                        ✨ Submit Request
+                    </button>
+                </div>
+            </form>
+        </div>
+
+        <div class="card rules">
+            <h3>📜 Day Off Rules</h3>
+            <ul>
+                <li>✓ 1 day off per week maximum</li>
+                <li>✓ Cannot repeat same weekday as last week</li>
+                <li>✓ No consecutive days off allowed</li>
+                <li>✓ Must not have shift scheduled on that day</li>
+            </ul>
+            <div class="tips">
+                <h4>💡 Pro Tips</h4>
+                <p>• Submit requests 48 hours in advance</p>
+                <p>• Check availability before submitting</p>
+                <p>• Manager reviews within 24 hours</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="loading" id="loading">
+        <div class="spinner"></div>
+        <p>Processing your request...</p>
+    </div>
+
+    <footer class="footer">
+        <p>© 2026 JISCare Employee Portal • Powered by AI Scheduler</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
